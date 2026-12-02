@@ -1,5 +1,7 @@
 # Poland consumer behaviour & e-commerce marketing
 
+**[Business brief (PDF, one page)](reports/poland-consumer-business-brief.pdf)**
+
 2 December 2026 | Independent research | For retailers and e-commerce teams
 
 ## 01 Market demand
